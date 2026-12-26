@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lu-yx-cie.github.io/anchor-future-you/sitemap.xml
